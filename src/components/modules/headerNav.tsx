@@ -4,6 +4,7 @@ import {
   Castle02Icon,
   CodesandboxIcon,
   LaptopProgrammingIcon,
+  NuclearPowerIcon,
   Settings01Icon,
   Vynil02Icon,
 } from "@hugeicons/core-free-icons";
@@ -27,6 +28,7 @@ function HeaderNav() {
     { path: "music", icon: Vynil02Icon, label: t(($) => $.menu.music) },
     { path: "playground", icon: CodesandboxIcon, label: t(($) => $.menu.playground) },
     { path: "about", icon: LaptopProgrammingIcon, label: t(($) => $.menu.about) },
+    { path: "projects", icon: NuclearPowerIcon, label: t(($) => $.menu.projects) },
     ...(isAdmin ? [{ path: "admin", icon: Castle02Icon, label: t(($) => $.menu.admin) }] : []),
     { path: "settings", icon: Settings01Icon, label: t(($) => $.settings.title) },
   ];

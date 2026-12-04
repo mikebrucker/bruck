@@ -19,6 +19,57 @@
   /* Card modals start this far from the top and pin their header at the same spot. */
   --spacing-modal-offset: 10dvh;
   --animate-marquee: marquee 40s linear infinite;
+  /* official brand colors, for the projects page language chips */
+  --color-typescript: #3178c6;
+  --color-javascript: #f7df1e;
+  --color-java-orange: #f89820;
+  /* darker than the logo blue #5382a1, which is only 1.9:1 on the orange; this is 5.1:1 (WCAG AA) */
+  --color-java-blue: #1a3d5c;
+}
+
+/* Website chip on project cards: pulsing theme glow on hover and focus.
+   An animation can't transition out, so the pulse only drives --glow-pulse and the
+   registered --glow-strength transitions, which lets leaving fade instead of snap. */
+@property --glow-strength {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --glow-pulse {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@keyframes glow {
+  50% {
+    --glow-pulse: 1;
+  }
+}
+
+@utility theme-glow {
+  box-shadow: 0 0 calc(var(--glow-strength) * (4px + 8px * var(--glow-pulse)))
+    calc(var(--glow-strength) * 3px * var(--glow-pulse)) var(--color-theme-500);
+  /* mixed into muted, the chip's resting color, so it fades back to a normal chip */
+  background-color: color-mix(
+    in oklab,
+    var(--color-theme-500) calc(var(--glow-strength) * (15% + 15% * var(--glow-pulse))),
+    var(--color-muted)
+  );
+  transition: --glow-strength 400ms ease-out;
+  /* paused at rest: the pulse holds where it was while fading out, and costs nothing idle */
+  animation: glow 1.5s ease-in-out infinite paused;
+
+  &:hover,
+  &:focus-visible {
+    --glow-strength: 1;
+    animation-play-state: running;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 }
 
 /* The track renders the same covers twice, so shifting by half its width loops seamlessly */

@@ -3,6 +3,7 @@
 import {
   CodesandboxIcon,
   LaptopProgrammingIcon,
+  NuclearPowerIcon,
   Settings01Icon,
   Vynil02Icon,
 } from "@hugeicons/core-free-icons";
@@ -48,6 +49,13 @@ const cards: Array<DashboardCard> = [
     icon: LaptopProgrammingIcon,
     size: "compact",
     className: "sm:col-span-2",
+  },
+  {
+    key: "projects",
+    path: "projects",
+    icon: NuclearPowerIcon,
+    size: "default",
+    className: "sm:col-span-2 md:col-span-4",
   },
 ];
 

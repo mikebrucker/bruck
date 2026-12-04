@@ -7,6 +7,7 @@ import {
   CodesandboxIcon,
   LaptopProgrammingIcon,
   Moon02Icon,
+  NuclearPowerIcon,
   Playlist01Icon,
   Settings01Icon,
   Sun02Icon,
@@ -44,6 +45,7 @@ function Menu({ open, onClose, useTheme }: MenuProps) {
   const isAlbumsSelected = pathname.startsWith(`/${language}/music`);
   const isPlaygroundSelected = pathname.startsWith(`/${language}/playground`);
   const isAboutSelected = pathname.startsWith(`/${language}/about`);
+  const isProjectsSelected = pathname.startsWith(`/${language}/projects`);
   const isAdminSelected = pathname.startsWith(`/${language}/admin`);
   const isSettingsSelected = pathname.startsWith(`/${language}/settings`);
   const selectedClassName = navSelected;
@@ -118,6 +120,20 @@ function Menu({ open, onClose, useTheme }: MenuProps) {
               className={cn("size-6", isAboutSelected ? null : "text-theme-500")}
             />
             <span>{t(($) => $.menu.about)}</span>
+          </Link>
+        </Button>
+        <Button
+          asChild
+          variant="keyboard"
+          className={cn("justify-start h-13", isProjectsSelected ? selectedClassName : null)}
+          onClick={onClose}
+        >
+          <Link href={`/${language}/projects/`}>
+            <HugeiconsIcon
+              icon={NuclearPowerIcon}
+              className={cn("size-6", isProjectsSelected ? null : "text-theme-500")}
+            />
+            <span>{t(($) => $.menu.projects)}</span>
           </Link>
         </Button>
         {isAdmin ? (

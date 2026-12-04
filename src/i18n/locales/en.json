@@ -14,6 +14,10 @@
         "title": "About",
         "description": "The stack this website is built on."
       },
+      "projects": {
+        "title": "Projects",
+        "description": "My GitHub repositories."
+      },
       "settings": {
         "title": "Settings"
       }
@@ -76,6 +80,23 @@
     "styling": "Styling",
     "data": "Data",
     "i18n": "I18N"
+  },
+  "projects": {
+    "title": "Projects",
+    "error": "Could not load projects from GitHub.",
+    "stats": {
+      "homepage": "Website",
+      "stars": "Stars",
+      "forks": "Forks",
+      "created": "Created",
+      "updated": "Updated",
+      "license": "License",
+      "size": "Size",
+      "archived": "Archived",
+      "fork": "Fork",
+      "template": "Template",
+      "pages": "Pages"
+    }
   },
   "playground": {
     "title": "Component Playground",
@@ -218,6 +239,7 @@
     "music": "Music",
     "playground": "Playground",
     "about": "About",
+    "projects": "Projects",
     "admin": "Admin",
     "album": "Album",
     "artist": "Artist",

@@ -14,6 +14,10 @@
         "title": "Über",
         "description": "Der Stack, auf dem diese Website läuft."
       },
+      "projects": {
+        "title": "Projekte",
+        "description": "Meine GitHub-Repositories."
+      },
       "settings": {
         "title": "Einstellungen"
       }
@@ -76,6 +80,23 @@
     "styling": "Styling",
     "data": "Daten",
     "i18n": "I18N"
+  },
+  "projects": {
+    "title": "Projekte",
+    "error": "Projekte konnten nicht von GitHub geladen werden.",
+    "stats": {
+      "homepage": "Webseite",
+      "stars": "Sterne",
+      "forks": "Forks",
+      "created": "Erstellt",
+      "updated": "Aktualisiert",
+      "license": "Lizenz",
+      "size": "Größe",
+      "archived": "Archiviert",
+      "fork": "Fork",
+      "template": "Vorlage",
+      "pages": "Pages"
+    }
   },
   "playground": {
     "title": "Komponenten-Spielwiese",
@@ -218,6 +239,7 @@
     "music": "Musik",
     "playground": "Spielwiese",
     "about": "Über",
+    "projects": "Projekte",
     "admin": "Admin",
     "album": "Alben",
     "artist": "Künstler",
