@@ -3,6 +3,11 @@
 @import "shadcn/tailwind.css";
 @import "@mikebrucker/brucks/style/theme.css";
 
+@utility safe-area-y {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
 /* A phone on its side: short and wide, so card modals narrow down rather than
    span it. Keyed on height, since a landscape phone is as wide as a small laptop. */
 @custom-variant mobile-landscape {
