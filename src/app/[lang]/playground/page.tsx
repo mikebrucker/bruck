@@ -32,9 +32,7 @@ export default function RadixUiPage() {
   const { t } = useTranslation();
 
   return (
-    // An absolute sr-only node (SortableList's live region) escapes main's scroll and stretches the root
-    // far past the page, so once main hits bottom the scroll chains on into blank space. `fixed` keeps it
-    // out of the root's scroll height, and contain on main stops main's scroll from chaining to the root.
+    // Stops endless scroll past bottom: sr-only nodes stretched root, main chained into it.
     <div className="w-full max-w-5xl mx-auto flex flex-col gap-4 [&_.sr-only]:fixed [#main:has(&)]:overscroll-y-contain">
       <h1 className="font-metal-mania font-semibold tracking-widest text-foreground text-xl sm:text-2xl transition-[font-size] duration-500">
         {t(($) => $.playground.title)}
