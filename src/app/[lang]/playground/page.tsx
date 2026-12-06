@@ -32,7 +32,7 @@ export default function RadixUiPage() {
   const { t } = useTranslation();
 
   return (
-    // Stops endless scroll past bottom: sr-only nodes stretched root, main chained into it.
+    // Stops endless scroll past bottom
     <div className="w-full max-w-5xl mx-auto flex flex-col gap-4 [&_.sr-only]:fixed [#main:has(&)]:overscroll-y-contain">
       <h1 className="font-metal-mania font-semibold tracking-widest text-foreground text-xl sm:text-2xl transition-[font-size] duration-500">
         {t(($) => $.playground.title)}
